@@ -1,5 +1,5 @@
 name: 2. Add Identifiers
-run-name: Add Identifiers (${{ github.ref_name }})
+run-name: Add Identifiers (${{ group.org.nightscout.TEAMID.trio.trio-app-group }})
 on:
   workflow_dispatch:
 
